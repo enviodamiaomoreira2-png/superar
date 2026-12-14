@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/api/index",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/api/og",
+      "destination": "/share-logo-20261022.png",
+      "permanent": false
+    }
+  ]
+}
